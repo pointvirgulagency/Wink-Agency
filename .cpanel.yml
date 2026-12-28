@@ -1,6 +1,6 @@
+
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/winkcon/astro-test
-    - /bin/mkdir -p $DEPLOYPATH
-    - /bin/cp -R dist/. $DEPLOYPATH/
+    - /bin/mkdir -p /home/winkcon/astro-test
+    - /bin/cp -R /home/winkcon/repositories/Wink-Agency/dist/. /home/winkcon/astro-test/
