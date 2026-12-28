@@ -2,6 +2,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/winkcon/repositories/Wink-Agency
+    - export DEPLOYPATH=/home/winkcon/public_html/wink-test
     - /bin/mkdir -p $DEPLOYPATH
     - /bin/cp -R dist/. $DEPLOYPATH
